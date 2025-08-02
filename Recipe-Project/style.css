@@ -1,0 +1,170 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.container {
+    height: 100vh;
+    width: 100vw;
+    overflow-x: hidden;
+    background-image: linear-gradient( 89.2deg,  rgba(255,255,255,1) -1.3%, rgba(253,109,38,1) 281.6% );
+
+}
+
+
+.nav-container {
+    width: 100vw;
+    background: #FEAC5E;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #4BC0C8, #C779D0, #FEAC5E);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #4BC0C8, #C779D0, #FEAC5E); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+
+    height: 80px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative
+}
+
+
+
+
+nav {
+    width: 100%;
+    
+ 
+}
+
+
+
+#nav-list {
+
+    width: 100%;
+    padding: 15px;
+    list-style: none;
+    font-size: 2.5rem;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+#head-text {
+    font-size: 2.8rem;
+    color: white;
+}
+
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+#navItems {
+    display: flex;
+    gap: 40px;
+    
+}
+
+
+.footer {
+    background: #FEAC5E;  /* fallback for old browsers */
+    background: -webkit-linear-gradient(to right, #4BC0C8, #C779D0, #FEAC5E);  /* Chrome 10-25, Safari 5.1-6 */
+    background: linear-gradient(to right, #4BC0C8, #C779D0, #FEAC5E); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
+    text-align: center;
+}
+
+.footer p {
+    color: white;
+    font-size: 2rem;
+}
+
+
+.contentBox {
+    width: 50%;
+    /* border: 1px solid black; */
+    margin: auto;
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    padding: 3rem;
+    box-shadow: 3px 3px 30px black;
+}
+
+
+.item {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    
+}
+
+
+.rightBox {
+    position: relative;
+    overflow: hidden
+}
+
+
+.rightBox img {
+    
+    border-radius: 20px;
+    transition: all 0.6s linear 0s;
+}
+
+.rightBox img:hover {
+    transform: scale(1.1);
+}
+
+
+.leftBox {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    
+}
+
+.leftBox h2 {
+    font-size: 2rem;
+}
+
+.ingBox {
+    font-size: 1.4rem;
+}
+
+.recipeBox {
+    font-size: 1.1rem;
+}
+
+
+
+.rightBox .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(117, 101, 101, 0.397);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 20px;
+    opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+  pointer-events: none; 
+}
+
+.rightBox:hover .overlay {
+  /* ✅ on hover, show it */
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.rightBox .overlay span {
+    font-size: 1.2rem;
+    color: white;
+}
+
+
+
